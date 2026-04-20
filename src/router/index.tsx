@@ -12,8 +12,8 @@ export default function Router() {
       <Route path="/" element={<HomePage />} />
       <Route path="/expenses" element={<ExpensesPage />} />
       <Route path="/expenses/new" element={<AddExpensePage />} />
-      <Route path="/expenses/:id/edit" element={<EditExpensePage />} />
       <Route path="/expenses/:id" element={<ExpenseDetailPage />} />
+      <Route path="/expenses/:id/edit" element={<EditExpensePage />} />
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
   );
